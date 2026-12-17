@@ -8,13 +8,14 @@
 
 <!-- Portfolio & Links -->
 <p align="center">
-  <a href="https://rayramy04.github.io/portfolio/" target="_blank" rel="noopener noreferrer">
+  <a href="https://rayrepo.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-rayramy04-00d451?style=for-the-badge&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://rayramy04.github.io/linkcard/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/🔗%20LINKS-rayramy04-0066cc?style=for-the-badge&logoColor=white" alt="Links" />
   </a>
 </p>
+<p align="center">Contact: <a href="mailto:hello@rayrepo.com">hello@rayrepo.com</a></p>
 
 <!-- Skills -->
 <h2 align="center">💻 Skills</h2>
