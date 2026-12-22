@@ -14,6 +14,9 @@
   <a href="https://links.rayrepo.com/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/badge/🔗%20LINKS-rayramy04-0066cc?style=for-the-badge&logoColor=white" alt="Links" />
   </a>
+  <a href="https://buymeacoffee.com/rayrepo" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/☕%20BUY%20ME%20A%20COFFEE-rayrepo-ffdd00?style=for-the-badge&logoColor=white" alt="Buy me a coffee" />
+  </a>
 </p>
 <p align="center">Contact: hello[at]rayrepo.com</p>
 
